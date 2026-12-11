@@ -1,0 +1,302 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-gradient-start: #F3F7F5;
+  --bg-gradient-mid: #F8FAF9;
+  --bg-gradient-end: #EDF3F0;
+  --text-main: #0F1F17;
+  --text-body: #3E5247;
+  --text-muted: #6E8478;
+  --sage-accent: #23533E;
+  --sage-border: #D3E0D8;
+}
+
+body {
+  background-color: #F6F9F7;
+  background-image: 
+    radial-gradient(ellipse 90% 50% at 50% -5%, #DFECE4 0%, transparent 70%),
+    radial-gradient(ellipse 70% 50% at 90% 15%, #E9F1EC 0%, transparent 60%),
+    radial-gradient(ellipse 80% 60% at 10% 40%, #E3EDE7 0%, transparent 60%);
+  background-attachment: fixed;
+  color: var(--text-main);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* Elegant Editorial Serif Typography */
+.editorial-title {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  color: #0F1F17;
+}
+
+/* Giant Typography for Dealyn-style Hero */
+.hero-giant-text {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.06em;
+  color: #0F1F17;
+  line-height: 0.85;
+  text-shadow: 0 4px 30px rgba(15, 31, 23, 0.05);
+}
+
+/* 3D Perspective Container */
+.perspective-container {
+  perspective: 1400px;
+}
+
+/* 3D Tilted Smart Travel Document Card */
+.tilted-id-card {
+  transform: rotateY(-9deg) rotateX(7deg) rotateZ(-1.5deg);
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.5s ease;
+  box-shadow: 
+    -20px 30px 60px -15px rgba(20, 45, 32, 0.22),
+    0 10px 25px -5px rgba(20, 45, 32, 0.1),
+    0 0 0 1px rgba(255, 255, 255, 0.6) inset;
+}
+
+.tilted-id-card:hover {
+  transform: rotateY(-2deg) rotateX(2deg) rotateZ(0deg) translateY(-8px);
+  box-shadow: 
+    -25px 40px 75px -15px rgba(20, 45, 32, 0.28),
+    0 15px 35px -5px rgba(20, 45, 32, 0.15),
+    0 0 0 1px rgba(255, 255, 255, 0.8) inset;
+}
+
+/* Laser Scanline Animation */
+@keyframes laser-scan {
+  0% {
+    top: 0%;
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    top: 96%;
+    opacity: 0;
+  }
+}
+
+.laser-scanner-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #22C55E, #10B981, transparent);
+  box-shadow: 0 0 14px 2px rgba(34, 197, 94, 0.85);
+  animation: laser-scan 2.6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  z-index: 20;
+  pointer-events: none;
+}
+
+/* Floating Pills Keyframes */
+@keyframes float-pill-1 {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1.2deg);
+  }
+}
+
+@keyframes float-pill-2 {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(9px) rotate(-1.5deg);
+  }
+}
+
+@keyframes float-pill-3 {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(-1deg);
+  }
+}
+
+.animate-float-1 {
+  animation: float-pill-1 4.2s ease-in-out infinite;
+}
+
+.animate-float-2 {
+  animation: float-pill-2 5.1s ease-in-out infinite;
+}
+
+.animate-float-3 {
+  animation: float-pill-3 4.6s ease-in-out infinite;
+}
+
+/* Floating Hero Badge Pill */
+.hero-pill-badge {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(35, 83, 62, 0.16);
+  box-shadow: 0 4px 14px -2px rgba(20, 45, 32, 0.08), 0 1px 3px rgba(0, 0, 0, 0.04);
+  color: #193B2C;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  padding: 7px 14px;
+  border-radius: 9999px;
+  white-space: nowrap;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero-pill-badge:hover {
+  background: #FFFFFF;
+  border-color: rgba(35, 83, 62, 0.35);
+  box-shadow: 0 8px 22px -4px rgba(20, 45, 32, 0.16);
+  transform: translateY(-2px) scale(1.03);
+}
+
+/* Layered Stacked Card Styles (as seen in the reference screenshot) */
+.stacked-card-wrapper {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.stacked-card-layer-2 {
+  position: absolute;
+  top: -24px;
+  left: 36px;
+  right: 36px;
+  height: 60px;
+  background: #E8EFEA;
+  border: 1px solid rgba(45, 90, 70, 0.12);
+  border-radius: 28px;
+  z-index: 1;
+}
+
+.stacked-card-layer-1 {
+  position: absolute;
+  top: -12px;
+  left: 18px;
+  right: 18px;
+  height: 60px;
+  background: #F7F5EE;
+  border: 1px solid rgba(45, 90, 70, 0.15);
+  border-radius: 28px;
+  z-index: 2;
+}
+
+.stacked-card-main {
+  position: relative;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(35, 83, 62, 0.14);
+  border-radius: 28px;
+  box-shadow: 0 24px 65px -15px rgba(25, 55, 40, 0.1), 0 2px 10px -2px rgba(25, 55, 40, 0.04);
+  z-index: 3;
+}
+
+/* Clean Pill Button */
+.btn-pill-primary {
+  background-color: #FAF9F5;
+  color: #0F1F17;
+  border: 1px solid rgba(35, 83, 62, 0.22);
+  box-shadow: 0 2px 8px -2px rgba(35, 83, 62, 0.12);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-pill-primary:hover {
+  background-color: #FFFFFF;
+  border-color: rgba(35, 83, 62, 0.45);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px -3px rgba(35, 83, 62, 0.18);
+}
+
+.btn-pill-dark {
+  background-color: #193B2C;
+  color: #FFFFFF;
+  border: 1px solid #11281E;
+  box-shadow: 0 4px 14px -3px rgba(25, 55, 40, 0.25);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-pill-dark:hover {
+  background-color: #11281E;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px -4px rgba(25, 55, 40, 0.35);
+}
+
+/* Light Card Panels */
+.light-panel {
+  background-color: #FAF9F5;
+  border: 1px solid rgba(35, 83, 62, 0.12);
+  border-radius: 16px;
+  transition: all 0.2s ease;
+}
+
+.light-panel:hover {
+  border-color: rgba(35, 83, 62, 0.25);
+}
+
+/* Clean Custom Slider */
+.slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  outline: none;
+  cursor: ew-resize;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 30;
+}
+
+.slider-thumb::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 4px;
+  height: 100%;
+  background: transparent;
+  cursor: ew-resize;
+}
+
+/* Minimal Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4F7F5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C4D3CB;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9BB3A5;
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

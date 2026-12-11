@@ -1,0 +1,14 @@
+<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+        <rect width="160" height="160" fill="#0A0F1D"/>
+        <!-- iPad tablet frame -->
+        <rect x="12" y="12" width="136" height="136" rx="8" stroke="#F43F5E" stroke-width="2.5" fill="#080C16"/>
+        <circle cx="80" cy="72" r="30" fill="#FCD34D" opacity="0.9"/>
+        <path d="M52 68 C52 50, 108 50, 108 68 Z" fill="#0F172A"/>
+        <rect x="64" y="70" width="14" height="9" rx="2" stroke="#0F172A" stroke-width="1.5" fill="none"/>
+        <rect x="82" y="70" width="14" height="9" rx="2" stroke="#0F172A" stroke-width="1.5" fill="none"/>
+        <path d="M38 140 C38 105, 122 105, 122 140 Z" fill="#0C4A6E"/>
+        <!-- Moire interference screen grid -->
+        <path d="M12 35 L148 35 M12 60 L148 60 M12 85 L148 85 M12 110 L148 110 M12 135 L148 135" stroke="#38BDF8" stroke-width="0.75" stroke-dasharray="2 3" opacity="0.5"/>
+        <rect x="25" y="18" width="110" height="16" fill="#E11D48" rx="2"/>
+        <text x="32" y="29" fill="#FFFFFF" font-size="8" font-family="monospace" font-weight="bold">SCREEN SPOOF DETECTED</text>
+      </svg>

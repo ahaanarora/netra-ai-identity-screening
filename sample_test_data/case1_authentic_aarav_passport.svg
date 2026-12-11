@@ -1,0 +1,36 @@
+<svg viewBox="0 0 420 270" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+        <rect width="420" height="270" rx="10" fill="#111827"/>
+        <rect x="12" y="12" width="396" height="246" rx="8" stroke="rgba(255,255,255,0.14)" stroke-width="1.5" fill="#0C121E"/>
+        <!-- Top header with National Emblem of India -->
+        <circle cx="42" cy="40" r="18" fill="#1F2937" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0.4"/>
+        <text x="36" y="44" fill="#F59E0B" font-size="11" font-family="monospace" font-weight="bold">IND</text>
+        <text x="70" y="34" fill="#FFFFFF" font-size="12" font-weight="900" font-family="sans-serif" letter-spacing="0.5">भारत गणराज्य / REPUBLIC OF INDIA</text>
+        <text x="70" y="48" fill="#94A3B8" font-size="9" font-family="monospace">PASSPORT · ICAO 9303 MRTD · BIOMETRIC EMBEDDED</text>
+        <!-- Photo -->
+        <rect x="28" y="72" width="100" height="125" rx="5" fill="#030712" stroke="rgba(255,255,255,0.2)"/>
+        <!-- Aarav portrait -->
+        <circle cx="78" cy="120" r="24" fill="#F59E0B" opacity="0.9"/>
+        <path d="M52 115 C52 98, 104 98, 104 115 C96 104, 60 104, 52 115 Z" fill="#1E1B4B"/>
+        <circle cx="69" cy="118" r="2.5" fill="#0F172A"/>
+        <circle cx="87" cy="118" r="2.5" fill="#0F172A"/>
+        <path d="M72 132 Q78 137 84 132" stroke="#0F172A" stroke-width="1.5" fill="none"/>
+        <path d="M40 196 C40 156, 116 156, 116 196 Z" fill="#1E293B"/>
+        <path d="M64 165 L78 196 L92 165 Z" fill="#FFFFFF"/>
+        <!-- Fields -->
+        <text x="145" y="88" fill="#64748B" font-size="8" font-family="monospace">SURNAME / उपनाम</text>
+        <text x="145" y="102" fill="#FFFFFF" font-size="12" font-weight="bold" font-family="sans-serif">PATEL, AARAV V.</text>
+        <text x="145" y="120" fill="#64748B" font-size="8" font-family="monospace">NATIONALITY / राष्ट्रीयता</text>
+        <text x="145" y="132" fill="#FFFFFF" font-size="10" font-family="monospace">INDIAN (IND)</text>
+        <text x="270" y="120" fill="#64748B" font-size="8" font-family="monospace">DATE OF BIRTH / जन्म तिथि</text>
+        <text x="270" y="132" fill="#FFFFFF" font-size="10" font-family="monospace">14/07/1992</text>
+        <text x="145" y="150" fill="#64748B" font-size="8" font-family="monospace">PASSPORT NO. / पासपोर्ट सं.</text>
+        <text x="145" y="163" fill="#FFFFFF" font-size="11" font-family="monospace" font-weight="bold">M8492019</text>
+        <text x="270" y="150" fill="#64748B" font-size="8" font-family="monospace">EXPIRY / समाप्ति तिथि</text>
+        <text x="270" y="163" fill="#FFFFFF" font-size="10" font-family="monospace">12/08/2032</text>
+        <text x="145" y="180" fill="#64748B" font-size="8" font-family="monospace">PLACE OF ISSUE / जारी करने का स्थान</text>
+        <text x="145" y="191" fill="#FFFFFF" font-size="10" font-family="monospace">AHMEDABAD, GUJARAT</text>
+        <!-- MRZ -->
+        <rect x="22" y="206" width="376" height="42" rx="4" fill="#050811"/>
+        <text x="32" y="222" fill="#94A3B8" font-size="9" font-family="monospace" letter-spacing="1.5">P&lt;INDPATEL&lt;&lt;AARAV&lt;V&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</text>
+        <text x="32" y="238" fill="#94A3B8" font-size="9" font-family="monospace" letter-spacing="1.5">M8492019&lt;6IND9207142M3208124&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;04</text>
+      </svg>
