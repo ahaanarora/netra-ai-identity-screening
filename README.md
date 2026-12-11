@@ -1,6 +1,5 @@
 # 🛡️ AI Based Fake Identity & Document Screening System
-**Smart India Hackathon (SIH 2026) · Problem Statement ID: 26188**  
-**Theme:** Ministry of Home Affairs (MHA) | **Category:** Software  
+
 **Team:** Hacknova (*"Be The Noor · Illuminate The Way"*)
 
 ---
